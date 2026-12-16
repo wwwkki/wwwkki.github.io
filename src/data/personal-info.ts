@@ -1,7 +1,7 @@
 export const personalInfo = {
   name: "wwwkki",
-  title: "Software Engineer",
-  bio: "Carpe diem.",
+  title: "Communication Engineering Student",
+  bio: "I study Communication Engineering at Sichuan University. I build interactive demos to explore robotics, computer vision, machine learning, software, embedded systems and communications.",
   avatar: "/avatar.jpg",
   social: {
     github: "https://github.com/wwwkki",
@@ -15,28 +15,22 @@ export const personalInfo = {
   location: "China",
   education: [
     {
-      degree: "Bachelor - Communication Engineering",
+      degree: "Bachelor’s in Communication Engineering",
       school: "Sichuan University",
-      period: "2023.9 - 2027.6",
+      period: "Sep 2023 – Jun 2027 (expected)",
     },
   ],
   experience: [
     {
       role: "Communication Engineer Intern",
       company: "Sichuan Zhunda Information Technology Co., Ltd.",
-      period: "2026.7.6 - 2026.7.31",
-      description:[
+      period: "Jul 2026",
+      description: [
         "Planning and Configuration of Large-Scale Campus Networks",
         "Enterprise Network Security Hardening and Data Storage",
         "Construction of Visualization and Hybrid Cloud Platforms",
-        "Al Fundamentals plus 5G Network Planning and Optimization",
+        "AI Fundamentals and 5G Network Planning and Optimization",
       ],
-    },
-    {
-      role: "XX Intern",
-      company: "XX Research Institute",
-      period: "XXXX - XXXX",
-      description: ["XXXX"],
     },
   ],
 };

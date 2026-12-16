@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /api/
-Disallow: /_next/
 
-Sitemap: https://wwwkki.vercel.app/sitemap.xml
+Sitemap: https://wwwkki.github.io/sitemap.xml
