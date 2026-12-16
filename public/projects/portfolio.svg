@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" fill="none">
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#575958"/>
+    </pattern>
+    <g id="page">
+      <rect width="100" height="76" rx="7" fill="#393d40" stroke="#838789"/>
+      <path d="M0 16H100" stroke="#838789"/>
+      <path d="M9 8H20M9 30H61M9 39H42" stroke="#fbf7ed" stroke-width="3" stroke-linecap="round"/>
+      <rect x="9" y="49" width="24" height="17" rx="3" fill="currentColor"/>
+      <rect x="38" y="49" width="24" height="17" rx="3" fill="#b8bdc0"/>
+      <rect x="67" y="49" width="24" height="17" rx="3" fill="#879096"/>
+    </g>
+  </defs>
+  <rect width="600" height="320" fill="#222628"/>
+  <rect width="600" height="320" fill="url(#dots)"/>
+  <g stroke="#ff8247" stroke-width="3">
+    <path d="M198 160H275M245 160V66H275M245 160V254H275M375 66H438M375 160H438M375 254H438"/>
+    <circle cx="245" cy="160" r="5" fill="#ff8247"/>
+  </g>
+  <rect x="48" y="107" width="150" height="106" rx="10" fill="#ff6b32"/>
+  <path d="m106 131-15 14 15 14m34-28 15 14-15 14m-10-33-14 38" stroke="#242628" stroke-width="6" stroke-linejoin="round"/>
+  <text x="123" y="192" fill="#202120" text-anchor="middle" font-family="monospace" font-size="18" font-weight="bold">projects.ts</text>
+  <use href="#page" x="275" y="28" color="#bb9aff"/>
+  <use href="#page" x="438" y="28" color="#89dafa"/>
+  <use href="#page" x="275" y="122" color="#ffd981"/>
+  <use href="#page" x="438" y="122" color="#ff8958"/>
+  <use href="#page" x="275" y="216" color="#9ebaff"/>
+  <use href="#page" x="438" y="216" color="#7de3bf"/>
+</svg>

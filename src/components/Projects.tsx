@@ -23,17 +23,26 @@ export default function Projects({ track }: { track?: Track }) {
       </nav>
       <div className={`grid gap-x-6 gap-y-12 sm:grid-cols-2 ${visible.length === 2 ? "" : "lg:grid-cols-3"}`}>
         {visible.map(project => (
-          <Link prefetch={false} className="project" key={project.slug} href={"/projects/" + project.slug + "/" + query}>
-            {"simulation" in project
-              ? <Plot kind={project.simulation} />
-              : <Image className="cover" src={project.cover} width={660} height={360} alt="" />}
-            <div className="flex items-center justify-between mt-5 gap-2">
-              <h3>{project.title}</h3>
-              <ArrowUpRight size={21} />
-            </div>
-            <p>{project.description}</p>
-            <span className="demo-link">View demo <ArrowUpRight size={15} /></span>
-          </Link>
+          <article className={"caseStudy" in project ? "project featured" : "project"} key={project.slug}>
+            <Link prefetch={false} className="project-body" href={"/projects/" + project.slug + "/" + query}>
+              {"simulation" in project
+                ? <Plot kind={project.simulation} />
+                : <Image className="cover" src={project.cover} width={660} height={352} alt="" />}
+              <div className="project-summary">
+                {"caseStudy" in project && <span className="mono">Software project</span>}
+                <h3>{project.title}</h3>
+                <p>{project.description}</p>
+              </div>
+              <span className="demo-link">
+                {"caseStudy" in project ? "Read case study" : "View demo"} <ArrowUpRight size={15} />
+              </span>
+            </Link>
+            {project.source && (
+              <a className="source-link" href={project.source} aria-label={"GitHub source for " + project.title}>
+                GitHub <ArrowUpRight size={14}/>
+              </a>
+            )}
+          </article>
         ))}
       </div>
     </section>

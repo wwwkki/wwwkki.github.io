@@ -35,15 +35,25 @@ export default async function ProjectPage({params}: Props) {
       <h1>{project.title}</h1>
       <p className="intro">{project.description}</p>
       <div className="mono mt-4">{[project.category,...project.tags].join(" / ")}</div>
-      {"simulation" in project
-        ? <Simulator kind={project.simulation}/>
-        : <div className="my-8">
+      {"simulation" in project ? <Simulator kind={project.simulation}/> :
+        "demo" in project ? <div className="my-8">
             <Image src={project.cover} alt={project.title} width={880} height={480} className="mb-5"/>
             <a href={project.demo} className="action">Launch demo <ArrowUpRight size={17}/></a>
-          </div>}
-      <h2>How it works</h2>
+          </div> : null}
+      <h2>{"caseStudy" in project ? "Design challenge" : "How it works"}</h2>
       <p className="copy">{project.notes}</p>
-      {project.source && <a className="action secondary mt-6" href={project.source}>View source <ArrowUpRight size={17}/></a>}
+      {"caseStudy" in project && project.caseStudy.map(section => (
+        <section key={section.title} className="mt-8 border-t border-black/15 pt-6">
+          <h3>{section.title}</h3>
+          <p className="copy mb-3">{section.body}</p>
+          <a className="demo-link" href={section.link}>{section.label} <ArrowUpRight size={15}/></a>
+        </section>
+      ))}
+      <div className="flex flex-wrap gap-3 mt-8">
+        {project.source && <a className="action secondary" href={project.source}>View on GitHub <ArrowUpRight size={17}/></a>}
+        {"caseStudy" in project && project.deployment &&
+          <a className="action secondary" href={project.deployment}>Deployment run <ArrowUpRight size={17}/></a>}
+      </div>
     </article>
   );
 }

@@ -40,6 +40,8 @@ For a project hosted elsewhere, put a landscape screenshot in `public/projects/`
 
 The source link is optional. The gallery, role links, detail routes and sitemap use the same array. Rebuild after every change.
 
+For a repository without a live demo, follow the `portfolio` example. Supply a `cover`, a public `source` URL and a `caseStudy` array instead of `demo`. Each section links to evidence for one design decision. Pin code references to a commit so line numbers remain stable. For team projects or forks, describe the specific contribution and include the relevant patch or pull request.
+
 For a custom in-browser simulation, add its identifier to the project type, implement the visualization in [Plot.tsx](src/components/Plot.tsx) and register the controls in [Simulator.tsx](src/components/Simulator.tsx). Keep signal calculations in [signals.ts](src/lib/signals.ts). Describe the assumptions and distinguish simulations from hardware measurements.
 
 ## Review before sharing
