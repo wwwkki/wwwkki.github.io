@@ -1,5 +1,6 @@
 import { ArrowUpRight, Mail } from "lucide-react";
 import { personalInfo } from "@/data/personal-info";
+import ResumeLink from "@/components/portfolio/ResumeLink";
 
 export default function ContactPage() {
   const {email, github} = personalInfo.social;
@@ -11,6 +12,7 @@ export default function ContactPage() {
       <div className="mt-8 flex flex-wrap gap-3">
         <a className="action" href={"mailto:" + email}><Mail size={17}/>{email}</a>
         <a className="action secondary" href={github}>GitHub <ArrowUpRight size={17}/></a>
+        <ResumeLink download />
       </div>
     </section>
   );

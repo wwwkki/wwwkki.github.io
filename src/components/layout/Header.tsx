@@ -7,7 +7,7 @@ export default function Header() {
     <header className="site-header">
       <div className="wrap flex items-center justify-between">
         <Link prefetch={false} href="/" className="brand">
-          <AudioLines size={30} strokeWidth={2.7} />{personalInfo.name}
+          <AudioLines size={30} strokeWidth={2.7} />{personalInfo.handle}
         </Link>
         <nav className="flex items-center" aria-label="Main">
           <Link prefetch={false} href="/#projects">Projects</Link>

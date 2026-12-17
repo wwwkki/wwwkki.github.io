@@ -32,7 +32,15 @@ a:hover, button:hover { color: #bc3c0e; }
 .board svg { position: relative; }
 .availability { color: #3f5146; font-size: 14px; font-weight: 500; }
 .availability span { width: 9px; height: 9px; background: #239861; border-radius: 50%; box-shadow: 0 0 0 4px #23986117; margin-left: 4px; }
-.hero h1 { font-size: clamp(53px,5.75vw,82px); font-weight: 650; letter-spacing: -.053em; line-height: 1.1; margin: 17px 0 19px; }
+.hero-identity { display: flex; align-items: center; gap: clamp(14px,1.7vw,24px); margin-bottom: 22px; }
+.portrait { width: 100%; height: auto; border-radius: 14px; }
+.hero-identity a { flex: none; width: clamp(68px,7vw,98px); border-radius: 14px; }
+.hero-identity a:hover { outline: 2px solid var(--accent); outline-offset: 3px; }
+.hero h1 { font-size: clamp(32px,4.65vw,65px); font-weight: 650; letter-spacing: -.053em; line-height: 1.1; margin-top: 8px; }
+.resume-link { display: inline-flex; align-items: center; gap: 7px; padding-block: 10px; font-size: 15px; font-weight: 600; }
+.hero-actions .resume-link { padding-inline: 5px; }
+.role-heading .resume-link:first-child { color: #ac350d; }
+.role-heading .resume-link:hover { text-decoration: underline; }
 .intro { color: var(--muted); max-width: 49ch; font-size: clamp(18px,1.48vw,21px); line-height: 1.58; letter-spacing: -.016em; }
 .hero .intro { max-width: 46ch; }
 .intro strong { color: var(--ink); font-weight: 600; }
@@ -87,6 +95,13 @@ a:hover, button:hover { color: #bc3c0e; }
 .detail { max-width: 810px; padding-block: 54px 95px; }
 .detail h1 { font-size: clamp(36px,5vw,64px); letter-spacing: -.055em; line-height: 1.1; font-weight: 650; margin: 20px 0; }
 .detail .intro { max-width: 65ch; }
+.profile-header { display: grid; grid-template-columns: minmax(145px,24%) 1fr; gap: 32px; align-items: center; }
+.profile-header h1 { margin: 10px 0 14px; font-size: clamp(38px,4.7vw,56px); }
+.profile-header .intro { font-size: 17px; }
+.profile h2 { padding-top: 24px; border-top: 1px solid var(--rule); }
+.profile .copy + .copy { margin-top: 28px; }
+.profile section[id] { scroll-margin-top: 42px; }
+.profile section:target h3 { color: #ac350d; }
 .detail h2 { margin-top: 38px; }
 .detail h3 { color: var(--ink); }
 .copy { margin-top: 12px; font-size: 17px; line-height: 1.7; color: var(--muted); }
@@ -100,7 +115,7 @@ a:hover, button:hover { color: #bc3c0e; }
 @media (max-width: 900px) {
   .wrap { width: 90%; }
   .hero { padding-block: 52px; }
-  .hero h1 { font-size: 5.9vw; }
+  .hero-actions .action { padding-inline: 12px; font-size: 14px; gap: 6px; }
   .hero .intro { font-size: 17px; }
 }
 @media (max-width: 720px) {
@@ -112,7 +127,12 @@ a:hover, button:hover { color: #bc3c0e; }
   .brand svg { width: 23px; }
   .contact-link { padding: 0; border: none; gap: 2px; }
   .hero { grid-template-columns: 1fr; padding: 46px 0 15px; }
-  .hero h1 { font-size: 11vw; }
+  .hero h1 { font-size: clamp(28px,9.2vw,54px); }
+  .hero-actions { gap: 6px 10px; }
+  .hero-actions .action { padding-inline: 10px; font-size: 13px; }
+  .profile-header { grid-template-columns: 1fr; gap: 24px; }
+  .profile-header .portrait { width: 120px; }
+  .profile-header .mono { font-size: 12px; }
   .hero .intro { max-width: none; }
   .board { width: min(93%,380px); margin: 14px auto 0; }
   .project-bar { padding: 20px 0 16px; gap: 5px; }
