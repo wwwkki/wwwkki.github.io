@@ -57,7 +57,7 @@ export default function PaperCard({ paper }: PaperCardProps) {
       </div>
 
       {/* Actions */}
-      <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-gray-50">
+      <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-gray-50 empty:hidden">
         {paper.doi && (
           <a
             href={`https://doi.org/${paper.doi}`}

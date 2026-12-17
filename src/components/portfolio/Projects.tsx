@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { portfolios, projectsFor, type Track } from "@/data/projects";
-import Plot from "./Plot";
+import Plot from "../simulations/Plot";
 import CopyLink from "./CopyLink";
 
 export default function Projects({ track }: { track?: Track }) {

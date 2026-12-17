@@ -2,9 +2,9 @@ import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import Simulator from "@/components/Simulator";
+import Simulator from "@/components/simulations/Simulator";
 import { Suspense } from "react";
-import PortfolioBack from "@/components/PortfolioBack";
+import PortfolioBack from "@/components/portfolio/PortfolioBack";
 import { portfolios, projects } from "@/data/projects";
 
 export function generateStaticParams() {

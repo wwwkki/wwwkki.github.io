@@ -1,5 +1,5 @@
-import SectionHeading from "@/components/SectionHeading";
-import TechCard, { categoryIcons } from "@/components/TechCard";
+import SectionHeading from "@/components/legacy/SectionHeading";
+import TechCard, { categoryIcons } from "@/components/legacy/TechCard";
 import { techCategories, techStack } from "@/data/tech-stack";
 
 export default function TechStackPage() {
@@ -8,7 +8,7 @@ export default function TechStackPage() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           title="Tech Stack"
-          description="The technologies and tools I use and continue to learn"
+          description="Sample technology categories from the original site template"
         />
 
         <div className="space-y-16">

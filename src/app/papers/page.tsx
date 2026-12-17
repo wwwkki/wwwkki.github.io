@@ -1,5 +1,5 @@
-import SectionHeading from "@/components/SectionHeading";
-import PaperCard from "@/components/PaperCard";
+import SectionHeading from "@/components/legacy/SectionHeading";
+import PaperCard from "@/components/legacy/PaperCard";
 import { papers, researchInterests } from "@/data/papers";
 import { Lightbulb } from "lucide-react";
 
@@ -9,7 +9,7 @@ export default function PapersPage() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           title="Publications"
-          description="My academic research and published work"
+          description="Sample publication entries for the original site template"
         />
 
         {/* Research Interests */}

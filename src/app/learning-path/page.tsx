@@ -1,5 +1,5 @@
-import SectionHeading from "@/components/SectionHeading";
-import TimelineItem from "@/components/TimelineItem";
+import SectionHeading from "@/components/legacy/SectionHeading";
+import TimelineItem from "@/components/legacy/TimelineItem";
 import { learningPath } from "@/data/learning-path";
 
 export default function LearningPathPage() {
@@ -8,7 +8,7 @@ export default function LearningPathPage() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           title="Learning Path"
-          description="A record of my technical growth from fundamentals to advanced practice"
+          description="Sample learning milestones from the original site template"
         />
 
         <div className="mt-8">

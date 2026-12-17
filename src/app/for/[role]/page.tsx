@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { portfolios } from "@/data/projects";
 import { personalInfo } from "@/data/personal-info";
-import Projects from "@/components/Projects";
+import Projects from "@/components/portfolio/Projects";
 
 type Props = { params: Promise<{ role: string }> };
 

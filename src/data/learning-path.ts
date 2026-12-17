@@ -24,7 +24,6 @@ export const learningPath: LearningMilestone[] = [
     description: "Built a first static blog with HTML, CSS, and JavaScript while learning the fundamentals of frontend development.",
     type: "project",
     tags: ["HTML", "CSS", "JavaScript"],
-    link: "https://github.com/yourusername/first-blog",
   },
   {
     id: "3",
@@ -49,7 +48,6 @@ export const learningPath: LearningMilestone[] = [
     description: "Started contributing to open-source projects on GitHub, submitted a first pull request, and learned collaborative Git workflows.",
     type: "milestone",
     tags: ["Open Source", "Git", "GitHub"],
-    link: "https://github.com/yourusername",
   },
   {
     id: "6",
@@ -58,7 +56,6 @@ export const learningPath: LearningMilestone[] = [
     description: "Researched and implemented a hybrid recommendation algorithm based on collaborative filtering and deep learning, resulting in an outstanding thesis.",
     type: "project",
     tags: ["Python", "Recommendation Systems", "Deep Learning", "PyTorch"],
-    link: "https://github.com/yourusername/recommender-system",
   },
   {
     id: "7",
@@ -75,7 +72,6 @@ export const learningPath: LearningMilestone[] = [
     description: "Published a paper on knowledge-graph-enhanced text classification in a leading Chinese academic journal.",
     type: "paper",
     tags: ["NLP", "Knowledge Graphs", "Research Papers"],
-    link: "#",
   },
   {
     id: "9",
@@ -92,7 +88,6 @@ export const learningPath: LearningMilestone[] = [
     description: "Built a full-stack SaaS application with the Next.js 13+ App Router, Prisma ORM, and NextAuth.",
     type: "project",
     tags: ["Next.js", "TypeScript", "Prisma", "Full Stack"],
-    link: "https://github.com/yourusername/saas-app",
   },
   {
     id: "11",
@@ -101,7 +96,6 @@ export const learningPath: LearningMilestone[] = [
     description: "Studied LangChain, vector databases, and RAG architectures, then built an LLM-powered question-answering system.",
     type: "project",
     tags: ["LLM", "LangChain", "RAG", "Vector Databases"],
-    link: "https://github.com/yourusername/llm-qa-system",
   },
   {
     id: "12",
